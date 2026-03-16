@@ -4,7 +4,7 @@ import { FaAppStore, FaAppStoreIos, FaGooglePlay } from 'react-icons/fa';
 const Header = () => {
     return (
         <header>
-            <div className="flex flex-col gap-7 items-center my-12">
+            <div className="flex flex-col gap-7 items-center mt-12">
                 <h1 className="text-6xl text-center text-black font-bold">We Build
                     <br />
                     <span className="text-fuchsia-500">Productive </span>
