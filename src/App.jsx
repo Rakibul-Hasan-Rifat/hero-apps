@@ -1,10 +1,11 @@
 import './App.css'
+import Navbar from './components/common/Navbar'
 
 function App() {
 
   return (
     <>
-      <h1 className="text-5xl font-semibold text-center">Hero Apps</h1>
+      <Navbar />
     </>
   )
 }
