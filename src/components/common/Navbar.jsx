@@ -28,7 +28,7 @@ const Navbar = () => {
     )
 
     return (
-        <nav className="bg-white text-gray-500">
+        <nav className="bg-white text-gray-500 font-semibold">
             <div className="navbar max-w-6xl mx-auto py-4 shadow-sm">
                 <div className="navbar-start">
                     <div className="dropdown">
