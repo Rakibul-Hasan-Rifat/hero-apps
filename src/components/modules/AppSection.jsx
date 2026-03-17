@@ -7,10 +7,7 @@ const appsPromise = fetch("data.json").then(res => res.json())
 
 const AppSection = () => {
 
-    const apps = use(appsPromise)
-
-    console.log(apps);
-
+    const apps = use(appsPromise);
 
     return (
         <Suspense fallback={<Loading />}>

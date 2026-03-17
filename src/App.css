@@ -5,3 +5,8 @@
     font-family: "Poppins", sans-serif;
     font-style: normal;
 }
+
+.active {
+    color: #632ee3;
+    border-bottom: 3px solid #632ee3;
+}

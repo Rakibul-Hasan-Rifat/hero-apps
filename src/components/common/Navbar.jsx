@@ -1,28 +1,29 @@
 import { BiHome } from 'react-icons/bi';
 import { FaAppStore, FaGithub } from 'react-icons/fa';
 import { MdInstallDesktop } from 'react-icons/md';
+import { NavLink } from 'react-router';
 
 const Navbar = () => {
 
     const links = (
         <>
             <li>
-                <a>
+                <NavLink to="/" className="hover:bg-gray-400/40">
                     <BiHome />
                     <span>Home</span>
-                </a>
+                </NavLink>
             </li>
             <li>
-                <a>
+                <NavLink to="/apps" className="hover:bg-gray-400/40">
                     <FaAppStore />
                     <span>Apps</span>
-                </a>
+                </NavLink>
             </li>
             <li>
-                <a>
+                <NavLink to="installs" className="hover:bg-gray-400/40">
                     <MdInstallDesktop />
                     <span>Installation</span>
-                </a>
+                </NavLink>
             </li>
         </>
     )
@@ -37,7 +38,7 @@ const Navbar = () => {
                         </div>
                         <ul
                             tabIndex="-1"
-                            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow gap-2">
                             {links}
                         </ul>
                     </div>
@@ -47,7 +48,7 @@ const Navbar = () => {
                         </a>
                 </div>
                 <div className="navbar-center hidden lg:flex">
-                    <ul className="menu menu-horizontal px-1">
+                    <ul className="menu menu-horizontal px-1 gap-2">
                         {links}
                     </ul>
                 </div>
