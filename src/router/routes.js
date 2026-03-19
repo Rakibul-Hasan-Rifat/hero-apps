@@ -21,8 +21,8 @@ const router = createBrowserRouter([
             Component: AllApps
           },
           {
-            path: ":appId",
-            // loader: () => {},
+            path: "/apps/:appId",
+            loader: ({ params }) => fetch("/data.json").then(res => res.json()).then(res => res.find(app => app.id == params.appId)),
             Component: AppDetails
           }
         ]

@@ -1,9 +1,18 @@
 import { HiOutlineDownload, HiStar } from "react-icons/hi";
+import { useNavigate } from "react-router";
 
 const AppCard = ({ app }) => {
-    const { title, image, ratingAvg, downloads } = app;
+
+    const navigate = useNavigate();
+
+    const { id, title, image, ratingAvg, downloads } = app;
+
+    const handleClick = (appId) => {
+        navigate(`/apps/${appId}`)
+    }
+
     return (
-        <div className="min-w-68 flex flex-col gap-3 rounded-lg p-4 bg-white cursor-pointer hover:scale-103 duration-300">
+        <div onClick={() => handleClick(id)} className="min-w-68 flex flex-col gap-3 rounded-lg p-4 bg-white cursor-pointer hover:scale-103 duration-300">
             <img src={image} className="rounded-xl object-contain" alt="" />
             <h4 className="text-xl text-center text-black font-semibold">{title}</h4>
             <div className="flex justify-between">
