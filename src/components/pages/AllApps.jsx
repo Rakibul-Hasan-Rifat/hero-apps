@@ -20,7 +20,7 @@ const AllApps = () => {
 
                 <div className="w-full mt-12 flex flex-col items-center gap-5">
                     <div className="w-full flex justify-between items-center text-gray-600 font-semibold">
-                        <h4>{allApps.length} Apps Found</h4>
+                        <h4 className="font-bold underline">({allApps.length}) Apps Found</h4>
                         <label className="input bg-white border-0 outline-0">
                             <svg className="h-[1.5em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
                                 <g
