@@ -3,6 +3,7 @@ import Home from "../Home";
 import MainLayout from "../components/layouts/MainLayout";
 import AllApps from "../components/pages/AllApps";
 import AppDetails from "../components/pages/AppDetails";
+import InstalledApps from "../components/pages/InstalledApps";
 
 const router = createBrowserRouter([
   {
@@ -29,7 +30,7 @@ const router = createBrowserRouter([
       },
       {
         path: "/installs",
-        Component: 'installs'
+        Component: InstalledApps
       }
     ]
   },
