@@ -1,7 +1,7 @@
 import { BiHome } from 'react-icons/bi';
 import { FaAppStore, FaGithub } from 'react-icons/fa';
 import { MdInstallDesktop } from 'react-icons/md';
-import { NavLink } from 'react-router';
+import { Link, NavLink } from 'react-router';
 
 const Navbar = () => {
 
@@ -42,10 +42,10 @@ const Navbar = () => {
                             {links}
                         </ul>
                     </div>
-                    <a href='/' className="btn text-xl text-fuchsia-500 bg-transparent border-0 shadow-none">
+                    <Link to='/' className="btn text-xl text-fuchsia-500 bg-transparent border-0 shadow-none">
                         <img src="/public/media/icons/logo.png" className="w-12" alt="" />
                         HERO.IO
-                        </a>
+                    </Link>
                 </div>
                 <div className="navbar-center hidden lg:flex">
                     <ul className="menu menu-horizontal px-1 gap-2">

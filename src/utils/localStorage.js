@@ -2,14 +2,21 @@ export const getAppsFromStorage = () => JSON.parse(localStorage.getItem("apps"))
 
 export const setAppToStorage = (appId) => {
 
-    const apps = getAppsFromStorage();
+    const appIds = getAppsFromStorage();
 
-    if (!apps.includes(appId)) {
-        const newApps = [...apps, appId];
-        localStorage.setItem("apps", JSON.stringify(newApps))
+    if (!appIds.includes(appId)) {
+        const newAppIds = [...appIds, appId];
+        localStorage.setItem("apps", JSON.stringify(newAppIds))
 
         return true;
     }
 
     return false;
 };
+
+export const removeAppFromStorage = (id) => {
+    const appIds = getAppsFromStorage();
+    const newAppIds = appIds.filter(appId => appId !== id);
+    localStorage.setItem("apps", JSON.stringify(newAppIds))
+    return true;
+}

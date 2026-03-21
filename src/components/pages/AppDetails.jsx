@@ -1,19 +1,24 @@
 import { FaStar } from "react-icons/fa";
 import { IoDownload } from "react-icons/io5";
-import { useLoaderData } from "react-router";
+import { useLoaderData, useNavigate } from "react-router";
 import RatingBarChart from "../modules/RatingBarChart";
 import { BsFillChatLeftTextFill } from "react-icons/bs";
-import { setAppToStorage } from "../../utils/localStorage";
+import { getAppsFromStorage, setAppToStorage } from "../../utils/localStorage";
 import toast, { Toaster } from "react-hot-toast";
 
 const AppDetails = () => {
 
     const app = useLoaderData();
+    const navigate = useNavigate();
+
     const { id, image, title, companyName, size, downloads, ratingAvg, reviews, ratings, description } = app;
+
+    const installedAppIds = getAppsFromStorage();
 
     const handleInstall = (appId) => {
         const result = setAppToStorage(appId)
         if (result) {
+            navigate("/installs")
             toast.success("The app is installed successfully!")
         } else {
             toast.error("The app is already installed in the system.")
@@ -56,7 +61,13 @@ const AppDetails = () => {
                             </div>
                         </div>
                         <div>
-                            <button onClick={() => handleInstall(id)} className="btn btn-lg bg-green-400 border-0">Install Now ({size}MB)</button>
+                            <button
+                                onClick={() => handleInstall(id)}
+                                disabled={installedAppIds.includes(id)}
+                                className="btn btn-lg bg-green-400 border-0 text-white"
+                            >
+                                {installedAppIds.includes(id) ? 'Installed' : `Install Now (${size}MB)`}
+                            </button>
                         </div>
                     </div>
                 </div>
