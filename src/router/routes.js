@@ -1,5 +1,5 @@
 import { createBrowserRouter } from "react-router";
-import Home from "../Home";
+import Home from "../components/pages/Home";
 import MainLayout from "../components/layouts/MainLayout";
 import AllApps from "../components/pages/AllApps";
 import AppDetails from "../components/pages/AppDetails";

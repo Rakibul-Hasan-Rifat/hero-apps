@@ -15,7 +15,7 @@ const AppSection = () => {
                 <h1 className="flex items-center gap-2 text-3xl font-bold text-center text-gray-900">Trending Apps
                     <FaArrowTrendUp className="text-purple-800" size={24} />
                 </h1>
-                <p className="text-gray-600">Explore All Trending Apps on the Market developed by us</p>
+                <p className="text-center p-2 text-gray-600">Explore All Trending Apps on the Market developed by us</p>
                 <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4">
                     {
                         apps.slice(0, 8).map(app => (

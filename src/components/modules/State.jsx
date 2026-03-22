@@ -4,8 +4,8 @@ import { IoDownload } from "react-icons/io5";
 const State = () => {
     return (
         <div className="flex flex-col items-center gap-6 py-8 bg-linear-to-br from-[#632EE3] to-[#9F62F2] text-white">
-            <h1 className="text-3xl font-bold text-center">Trusted by Millions, Built for You</h1>
-            <div className="stats mx-auto">
+            <h1 className="p-2 text-3xl font-bold text-center">Trusted by Millions, Built for You</h1>
+            <div className="stats stats-vertical md:stats-horizontal shadow mx-auto">
                 <div className="stat">
                     <div className="stat-figure">
                         <IoDownload size={36} />

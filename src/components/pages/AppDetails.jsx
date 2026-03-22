@@ -29,13 +29,13 @@ const AppDetails = () => {
         <>
             <Toaster />
             <section className="max-w-6xl mx-auto py-16">
-                <div className="flex gap-16 items-center justify-between text-gray-700">
+                <div className="p-2 flex flex-col md:flex-row gap-8 items-center justify-between text-gray-700">
                     <img src={image} alt="" className="w-full rounded-lg object-cover" />
-                    <div className="flex flex-col gap-4">
-                        <h1 className="flex items-center gap-2 text-4xl font-bold text-right text-gray-700">{title}</h1>
+                    <div className="flex flex-col gap-2 w-full md:w-auto">
+                        <h1 className="w-full flex gap-2 text-4xl font-bold text-gray-700">{title}</h1>
                         <p>Developed By <span className=" font-semibold text-purple-500">{companyName}</span></p>
                         <div className="divider divider-primary"></div>
-                        <div className="stats mx-auto">
+                        <div className="stats stats-vertical lg:stats-horizontal w-full md:w-auto shadow mx-auto">
                             <div className="stat">
                                 <div className="stat-figure">
                                     <IoDownload size={36} className="text-purple-600" />
@@ -64,7 +64,7 @@ const AppDetails = () => {
                             <button
                                 onClick={() => handleInstall(id)}
                                 disabled={installedAppIds.includes(id)}
-                                className="btn btn-lg bg-green-400 border-0 text-white"
+                                className="btn btn-lg w-full md:w-auto bg-green-400 border-0 text-white"
                             >
                                 {installedAppIds.includes(id) ? 'Installed' : `Install Now (${size}MB)`}
                             </button>
@@ -72,12 +72,12 @@ const AppDetails = () => {
                     </div>
                 </div>
                 <div className="divider"></div>
-                <div className="flex flex-col gap-4">
+                <div className="flex flex-col gap-4 p-2">
                     <h1 className="flex items-center gap-2 text-4xl font-bold text-right text-gray-700">Ratings</h1>
                     <RatingBarChart ratings={ratings} />
                 </div>
                 <div className="divider"></div>
-                <div className="flex flex-col gap-4">
+                <div className="flex flex-col gap-4 p-2">
                     <h1 className="flex items-center gap-2 text-4xl font-bold text-right text-gray-700">Description</h1>
                     {
                         description.split("\n\n").map(para => (

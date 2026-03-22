@@ -10,16 +10,16 @@ const AllApps = () => {
     console.log(allApps)
     return (
         <Suspense fallback={<Loading />}>
-            <section className="max-w-6xl mx-auto flex flex-col items-center justify-center gap-5 py-8">
+            <section className="max-w-6xl mx-auto flex flex-col items-center justify-center gap-5 py-8 px-4">
                 <div className="flex flex-col items-center gap-3">
-                    <h1 className="flex items-center gap-2 text-4xl font-bold text-right text-gray-700">Our All Applications
+                    <h1 className="flex items-center gap-2 text-4xl font-bold text-left md:text-center text-gray-700">Our All Applications
                         <DiVisualstudio className="text-purple-600" size={48} />
                     </h1>
                     <p className="text-gray-400 text-center">Explore All Apps on the Market developed by us. We code for Millions</p>
                 </div>
 
                 <div className="w-full mt-12 flex flex-col items-center gap-5">
-                    <div className="w-full flex justify-between items-center text-gray-600 font-semibold">
+                    <div className="w-full flex justify-center sm:justify-between flex-wrap items-center gap-3 text-gray-600 font-semibold">
                         <h4 className="font-bold underline">({allApps.length}) Apps Found</h4>
                         <label className="input bg-white border-0 outline-0">
                             <svg className="h-[1.5em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
