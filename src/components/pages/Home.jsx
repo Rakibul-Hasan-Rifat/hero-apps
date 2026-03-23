@@ -1,4 +1,3 @@
-import "../../App.css";
 import { Suspense } from 'react';
 import { Link } from 'react-router';
 import State from '../modules/State';

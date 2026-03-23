@@ -53,7 +53,7 @@ const Navbar = () => {
                     </ul>
                 </div>
                 <div className="navbar-end">
-                    <a className="btn bg-linear-to-br from-violet-500 to-fuchsia-500 border-0"><FaGithub />Contribute</a>
+                    <Link to="https://github.com/Rakibul-Hasan-Rifat" className="btn bg-linear-to-br from-violet-500 to-fuchsia-500 border-0"><FaGithub />Contribute</Link>
                 </div>
             </div>
         </nav>

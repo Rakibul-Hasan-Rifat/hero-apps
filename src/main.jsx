@@ -1,9 +1,8 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
+import './App.css'
 import './index.css'
-import App from './Home.jsx'
-import { RouterProvider } from 'react-router'
 import router from './router/routes.js'
+import { RouterProvider } from 'react-router'
+import { createRoot } from 'react-dom/client'
 
 createRoot(document.getElementById('root')).render(
   <RouterProvider router={router}/>

@@ -1,5 +1,5 @@
-import React from 'react';
-import { FaAppStore, FaAppStoreIos, FaGooglePlay } from 'react-icons/fa';
+import { FaAppStoreIos, FaGooglePlay } from 'react-icons/fa';
+import { Link } from 'react-router';
 
 const Header = () => {
     return (
@@ -12,12 +12,12 @@ const Header = () => {
                 </h1>
                 <p className='max-w-5xl mx-auto text-center text-black italic'><i>At <strong>HERO.IO</strong> , we craft innovative apps designed to make everyday life simpler, smarter, and more exciting. Our goal is to turn your ideas into digital experiences that truly make an impact</i></p>
                 <div className='flex gap-4 justify-center'>
-                    <button className="btn font-xl bg-white shadow hover:bg-gray-300 text-xl text-black border-0">
+                    <Link to="https://play.google.com/store/apps" className="btn font-xl bg-white shadow hover:bg-gray-300 text-xl text-black border-0">
                         <FaGooglePlay className="text-cyan-800" size={30} /> Google Play
-                    </button>
-                    <button className="btn font-xl bg-white shadow hover:bg-gray-300 text-xl text-black border-0">
+                    </Link>
+                    <Link to="https://www.apple.com/app-store" className="btn font-xl bg-white shadow hover:bg-gray-300 text-xl text-black border-0">
                         <FaAppStoreIos className="text-blue-400" size={30} /> App Store
-                    </button>
+                    </Link>
                 </div>
                 <div>
                     <img src="/public/media/images/hero.png" alt="" />
